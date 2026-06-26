@@ -1,0 +1,13 @@
+# Compiled binaries and object files
+*.exe
+*.o
+*.obj
+
+# Local database files
+students.csv
+
+# Temporary test logs and system outputs
+test_output.txt
+test_output_utf8.txt
+.vscode/ipch/
+.vscode/.browse.vc.db
